@@ -36,7 +36,7 @@ Ensure you have the following installed:
 - Git
 
 ### 2. Clone the Repository
-
+https://github.com/magdalenazdyb/task-management-system.git
 
 
 3. Create and Activate Virtual Environment
